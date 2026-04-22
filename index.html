@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cauvery Bhawan Hostel</title>
+<link rel="stylesheet" href="stylee.css">
+</head>
+
+<body>
+
+<!-- Announcement -->
+<marquee class="notice">
+Ragging is a criminal offence as per Supreme Court verdict
+</marquee>
+
+<!-- HEADER -->
+<header>
+    <h1>Cauvery Bhawan - 1</h1>
+    <h3>Girls Hostel</h3>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#login">Login</a>
+    <a href="#leave">Leave</a>
+    <a href="#fees">Fees</a>
+    <a href="#location">Location</a>
+</nav>
+
+<div class="content">
+
+<!-- ABOUT -->
+<section>
+    <p>
+        The hostel provides a safe and comfortable living environment for students.
+        It offers well-furnished rooms, 24×7 electricity, clean water, Wi-Fi,
+        mess facilities, and security.
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section>
+    <h2>Hostel Services</h2>
+    <ul>
+        <li>Wi-Fi</li>
+        <li>Mess</li>
+        <li>Laundry</li>
+        <li>RO Water</li>
+    </ul>
+</section>
+
+<!-- RULES -->
+<section>
+    <h2>Hostel Rules</h2>
+    <ol>
+        <li>Follow hostel timings</li>
+        <li>Maintain cleanliness</li>
+        <li>No outsiders allowed</li>
+    </ol>
+</section>
+
+<!-- FEES -->
+<section id="fees">
+<h2>Fee Structure</h2>
+<table>
+<tr><th>Room</th><th>Capacity</th><th>Fees</th></tr>
+<tr><td>Single</td><td>1</td><td>₹30000</td></tr>
+<tr><td>Double</td><td>2</td><td>₹20000</td></tr>
+<tr><td>Triple</td><td>3</td><td>₹15000</td></tr>
+</table>
+</section>
+
+<!-- LOGIN -->
+<section id="login">
+<h2>Student Login</h2>
+
+<input type="text" id="username" placeholder="Username">
+<input type="password" id="password" placeholder="Password">
+
+<div class="captcha">
+<span id="captchaQ"></span><br>
+<input type="text" id="captchaInput" placeholder="Enter CAPTCHA">
+</div>
+
+<button onclick="login()">Login</button>
+</section>
+
+<!-- LEAVE FORM -->
+<section id="leave">
+<h2>Leave Application</h2>
+
+<input type="text" placeholder="Name">
+<input type="text" placeholder="Student ID">
+<input type="date">
+<input type="date">
+
+<textarea placeholder="Reason"></textarea>
+
+<button onclick="submitLeave()">Submit Leave</button>
+</section>
+
+<!-- MAP (BOTTOM) -->
+<section id="location">
+<h2>Hostel Location</h2>
+<iframe src="https://maps.google.com/maps?q=Kurukshetra&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</section>
+
+</div>
+
+<footer>
+<p>📞 +91 98765 43210</p>
+<p>✉️ cauverybhawan@nitkkr.ac.in</p>
+</footer>
+
+<script src="scriptt.js"></script>
+</body>
+</html>
